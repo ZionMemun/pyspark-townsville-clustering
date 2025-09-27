@@ -1,5 +1,4 @@
-# pyspark-townsville-clustering
-# PySpark Townsville – Clustering & Streaming (Spring 2025)
+# PySpark Townsville – Clustering & Streaming
 
 ## 📂 Datasets
 - **Program Viewing Data** – viewing logs (device id, date/time, program, household).
